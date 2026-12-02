@@ -45,11 +45,11 @@ Flutter · Firebase · KBO 경기/구장 정보 · 구단 뉴스 · 날씨
 
 | 홈 | 경기 상세 | 좌석 후기 | 식음매장 후기 |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/home.jpg" width="175" alt="홈 화면"> | <img src="docs/screenshots/game.jpg" width="175" alt="경기 상세 화면"> | <img src="docs/screenshots/seat-review.jpg" width="175" alt="좌석 후기 화면"> | <img src="docs/screenshots/food-review.jpg" width="175" alt="식음매장 후기 화면"> |
+| <img src="docs/home.jpg" width="175" alt="홈 화면"> | <img src="docs/game.jpg" width="175" alt="경기 상세 화면"> | <img src="docs/seat-review.jpg" width="175" alt="좌석 후기 화면"> | <img src="docs/food-review.jpg" width="175" alt="식음매장 후기 화면"> |
 
 | 날씨 | 커뮤니티 | 마이페이지 |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/weather.jpg" width="175" alt="날씨 화면"> | <img src="docs/screenshots/community.jpg" width="175" alt="커뮤니티 화면"> | <img src="docs/screenshots/mypage.jpg" width="175" alt="마이페이지 화면"> |
+| <img src="docs/weather.jpg" width="175" alt="날씨 화면"> | <img src="docs/community.jpg" width="175" alt="커뮤니티 화면"> | <img src="docs/mypage.jpg" width="175" alt="마이페이지 화면"> |
 
 ## 🛠️ 기술 스택 및 시스템 구성
 
